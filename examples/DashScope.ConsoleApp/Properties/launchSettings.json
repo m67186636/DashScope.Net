@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "DashScope.ConsoleApp": {
+      "commandName": "Project",
+      "environmentVariables": {
+        "DOTNET_ENVIRONMENT": "Development"
+      }
+    }
+  }
+}
